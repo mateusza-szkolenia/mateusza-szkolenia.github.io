@@ -74,10 +74,21 @@ Ale po kolei...
 ## BIOS
 <!-- .element: style="color: #fff; background-color: #008;" -->
 
-Umie wczytać MBR  
-(446 bajtów)
+<div class='cols cols-2'>
+<div>
 
-Nie rozumie tablicy partycji, systemów plików
+Umie:
+* wczytać MBR  
+  (446 bajtów)
+
+</div>
+<div>
+
+Nie umie:
+* tablicy partycji
+* systemów plików
+
+</div>
 
 ---
 <!-- .slide: data-autofragments -->
@@ -157,8 +168,17 @@ moduły są na dysku
 
 ## ramdisk vs ramfs
 
-- rd: ramdisk
-- ramfs: RAM filesystem
+<div class='cols cols-2'>
+<div>
+
+ramdisk
+
+</div>
+<div>
+
+ramfs: RAM filesystem
+
+</div>
 
 ---
 <!-- .slide: data-autofragments -->
@@ -257,7 +277,7 @@ Use case #1:
 <!-- .slide: data-autofragments -->
 <!-- .slide: data-background="#822" -->
 
-# KVM / IPMI
+# KVM / IPMI / BMC
 
 - powolne, niewygodne
 - nieustandaryzowane  
