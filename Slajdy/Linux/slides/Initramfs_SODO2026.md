@@ -97,9 +97,23 @@ Nie umie:
 ## UEFI
 <!-- .element: style="color: #ff0; background-color: #004;" -->
 
-- Tablica partycji  
+<div class='cols cols-2'>
+<div>
+
+Umie:
+- Tablice partycji  
   (MBR lub GPT)
 - FAT
+
+</div>
+<div>
+
+Nie umie:
+- ext4
+- Linux kernel
+
+</div>
+</div>
 
 ---
 <!-- .slide: data-background="#030" -->
@@ -113,10 +127,23 @@ BIOS lub UEFI wczytuje bootloader (GRUB)
 ## GRUB
 <!-- .element: style="color: #312; background-color: #888;" -->
 
-- Tablica partycji
+<div class='cols cols-2'>
+<div>
+
+Umie:
+- Tablice partycji
 - FAT, ext4, XFS, ISO-9660
 
-<small>(w ograniczonym stopniu też: LVM, RAID, LUKS)</small>
+</div>
+<div>
+
+Umie trochę:
+- LVM
+- RAID
+- LUKS
+
+</div>
+</div>
 
 ---
 <!-- .slide: data-background="#030" -->
@@ -171,12 +198,14 @@ moduły są na dysku
 <div class='cols cols-2'>
 <div>
 
-ramdisk
+ramdisk  
+(block device)
 
 </div>
 <div>
 
-ramfs: RAM filesystem
+ramfs
+(drzewo katalogów)
 
 </div>
 
@@ -229,7 +258,7 @@ ramfs: RAM filesystem
 <iframe src='assets/initramfs-init.html' style='width: 60vw; height: 40vh;'></iframe>
 
 ---
-### skrypt `init`
+### `/bin/init` TL;DR
 
 ```sh
 # ...
@@ -244,6 +273,8 @@ exec run-init /newroot /bin/init "$@"
 # Busybox
 
 - lekka implementacja coreutils
+- util-linux
+- ip
 - ... i nie tylko
 
 ------
