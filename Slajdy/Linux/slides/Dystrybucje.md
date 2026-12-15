@@ -214,6 +214,7 @@ Na cześć Rocky'ego McGaugha (twórcy CentOS)
 - **Slackware**: Patrick Volkerding (osoba prywatna)
 - **Void Linux**: *Void Linux Contributors* (nieformalny zespół wolontariuszy)
 - **Arch Linux**: niezależni twórcy
+- **Alpine Linux**: *Alpine Linux Development Team* (niezależni twórcy)
 
 ------
 <!-- .slide: data-autofragments -->
@@ -292,9 +293,10 @@ Ubuntu 24.10 (Oracular Oriole)
 Ubuntu 25.04 (Plucky Puffin)  
 Ubuntu 25.10 (Questing Quokka)  
 **Ubuntu 26.04 LTS (Resolute Raccoon)**  
+Ubuntu 26.10 (Stonking Stingray)  
 ...  
-*Ubuntu 26.10 (Stonking Stingray)*    
-*Ubuntu 27.04 (T... T...)*  
+*Ubuntu 27.04 (Tenacious T-Rex)*  
+*Ubuntu 27.10 (U... U...)*  
 
 <!-- .element: style="column-count: 3; font-size: 0.45em;" -->
 <!-- .slide: data-background="linear-gradient(151deg, rgba(2,0,36,1) 3%, rgba(85,30,61,1) 43%, rgba(99,33,69,1) 74%, rgba(156,58,47,1) 94%)" -->
@@ -322,7 +324,7 @@ Ubuntu 25.10 (Questing Quokka)
 ## Fedora
 
 - wydania średnio dwa razy w roku
-- numeracja: ...40, 41, 42, 43...
+- numeracja: ...42, 43, 44, 45...
 - krótkie wsparcie
 - pole eksperymentalne RHEL
 
@@ -368,6 +370,8 @@ Debian 11 (Bullseye)
 Debian 12 (Bookworm)  
 **Debian 13 (Trixie)**  
 *Debian 14 (Forky)*  
+*Debian 15 (Duke)*  
+*Debian 16 (Gabby)*  
 ⸱⸱⸱  
 *Debian Sid*  
 
